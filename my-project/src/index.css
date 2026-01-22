@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+ /* importation de chaque css */
+@import './components/css/menu.css';
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #0B1C2D; 
+}
+.activeLink{
+    font-weight: bold;
+    color: #07c5fa;
+}
